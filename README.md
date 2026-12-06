@@ -1,6 +1,6 @@
 ### Hi, I'm Morgan Nichols
 
-Self-taught full-stack & native desktop developer in **Framingham, MA** (Eastern time), building under the **Hydra Foundry** name. My day-to-day stack spans **C++23 / WinUI 3 / Win2D**, **Rust / Tauri**, **TypeScript / React / Next.js / Node**, **Python**, **.NET**, **Android / Jetpack Compose**, **SQLite / PostgreSQL**, **Cloudflare Workers & Pages**, and **Blender / Three.js / UE4SS** game pipelines — shipped end-to-end with AI-assisted development workflows.
+Self-taught full-stack, native desktop, and **Realm of Crafts game developer** in **Framingham, MA** (Eastern time), building under the **Hydra Foundry** name. My day-to-day stack spans **C++23 / WinUI 3 / Win2D**, **Rust / Tauri**, **TypeScript / React / Next.js / Node**, **Python**, **.NET**, **Android / Jetpack Compose**, **SQLite / PostgreSQL**, **Cloudflare Workers & Pages**, and **Blender / Three.js / UE4SS** game pipelines — shipped end-to-end with AI-assisted development workflows.
 
 **Looking for:** early-career / junior full-stack, platform, or AI-adjacent software roles (prefer remote / WFH). US work authorization · no sponsorship needed.
 
@@ -23,12 +23,21 @@ Self-taught full-stack & native desktop developer in **Framingham, MA** (Eastern
 | --- | --- | --- |
 | [OpenBuild](https://github.com/Hydrada/OpenBuild) | TypeScript, Fastify, PostgreSQL | Open-source, self-hostable construction project management: drawings, RFIs, submittals, field logs, budgets and pay apps (v0.2.0 pre-release) |
 | [OpenDraft](https://github.com/Hydrada/OpenDraft) | Electron, TypeScript | Free, MIT-licensed PDF markup, measurement and takeoff for construction drawings (v0.1.1 test release) |
-| [Realm of Crafts](https://barebones-woodlands.brandondawson101.workers.dev/) | Blender Python, Three.js, glTF/Meshopt, Playwright | Live production contributor: 7 merged PRs shipping 40+ rigged 3D NPCs, creatures, PBR dragons, combat animations, and client stance/armor fixes (private upstream repo) |
+| [Realm of Crafts](https://barebones-woodlands.brandondawson101.workers.dev/) | Blender Python, Three.js, glTF/Meshopt, Playwright | **Game developer**: shipped 40+ rigged 3D NPCs, creatures, bosses, PBR dragons, armor sets, weapons, combat animations, and Three.js client improvements (private upstream repo) |
 | [Hydra-Video-Harness](https://github.com/Hydrada/Hydra-Video-Harness) | Electron, Node, Android | AI video job queue with live progress + companion app |
 | [Mosaic-Files](https://github.com/Hydrada/Mosaic-Files) | .NET 8 / WinUI 3 | Windows file manager with fast search + WSL/Docker browsing |
 | [Project-Forge-Public](https://github.com/Hydrada/Project-Forge-Public) | .NET 8 / WPF | Offline single-player trainer shell (safety-focused sample) |
 | [Hydrant-Flushing-Workbook](https://github.com/Hydrada/Hydrant-Flushing-Workbook) | Excel / VBA | Sanitized hydrant flushing program workbook demo |
 | [UtiliVault-Public](https://github.com/Hydrada/UtiliVault-Public) | Python / Flask | Archived snapshot of the earlier UtiliVault prototype (Drive intake, OCR); superseded by UtiliFolio |
+
+#### Realm of Crafts — 3D Model Showcase
+| Southside Isle NPCs | Mainland Mobs & PBR Dragons | Ranger Leather Armor v2 |
+| :---: | :---: | :---: |
+| ![Southside Isle NPCs](assets/roc-southside-npcs.webp) | ![Mainland Mobs and PBR Dragons](assets/roc-dragons-mobs.webp) | ![Ranger Leather Armor v2](assets/roc-ranger-armor.webp) |
+
+| Forge Guardian | Captain Blackbrine | Weapons & Ranged Arsenal |
+| :---: | :---: | :---: |
+| ![Forge Guardian](assets/roc-forge-guardian.webp) | ![Captain Blackbrine](assets/roc-captain-blackbrine.webp) | ![Weapons and Ranged Arsenal](assets/roc-weapons.webp) |
 
 #### Contact
 - Email: `st6.reapz@gmail.com`
