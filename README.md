@@ -23,7 +23,7 @@ Self-taught full-stack, native desktop, and **Realm of Crafts game developer** i
 | --- | --- | --- |
 | [OpenBuild](https://github.com/Hydrada/OpenBuild) | TypeScript, Fastify, PostgreSQL | Open-source, self-hostable construction project management: drawings, RFIs, submittals, field logs, budgets and pay apps (v0.2.0 pre-release) |
 | [OpenDraft](https://github.com/Hydrada/OpenDraft) | Electron, TypeScript | Free, MIT-licensed PDF markup, measurement and takeoff for construction drawings (v0.1.1 test release) |
-| [Realm of Crafts](https://barebones-woodlands.brandondawson101.workers.dev/) | Blender Python, Three.js, glTF/Meshopt, Playwright | **Game developer**: shipped 40+ rigged 3D NPCs, creatures, bosses, PBR dragons, armor sets, weapons, combat animations, and Three.js client improvements (private upstream repo) |
+| [Realm of Crafts](https://barebones-woodlands.brandondawson101.workers.dev/) | Blender Python, Three.js, glTF/Meshopt, Playwright | **Game developer**: original rigged 3D NPCs, elementals, creatures, bosses, weapons, combat animations, and Three.js client improvements (private upstream repo) |
 | [Hydra-Video-Harness](https://github.com/Hydrada/Hydra-Video-Harness) | Electron, Node, Android | AI video job queue with live progress + companion app |
 | [Mosaic-Files](https://github.com/Hydrada/Mosaic-Files) | .NET 8 / WinUI 3 | Windows file manager with fast search + WSL/Docker browsing |
 | [Project-Forge-Public](https://github.com/Hydrada/Project-Forge-Public) | .NET 8 / WPF | Offline single-player trainer shell (safety-focused sample) |
@@ -31,9 +31,9 @@ Self-taught full-stack, native desktop, and **Realm of Crafts game developer** i
 | [UtiliVault-Public](https://github.com/Hydrada/UtiliVault-Public) | Python / Flask | Archived snapshot of the earlier UtiliVault prototype (Drive intake, OCR); superseded by UtiliFolio |
 
 #### Realm of Crafts — 3D Model Showcase
-| Southside Isle NPCs | Mainland Mobs & PBR Dragons | Ranger Leather Armor v2 |
+| Southside Isle NPCs | Fire Elemental | Storm Spirit |
 | :---: | :---: | :---: |
-| ![Southside Isle NPCs](assets/roc-southside-npcs.webp) | ![Mainland Mobs and PBR Dragons](assets/roc-dragons-mobs.webp) | ![Ranger Leather Armor v2](assets/roc-ranger-armor.webp) |
+| ![Southside Isle NPCs](assets/roc-southside-npcs.webp) | ![Fire Elemental](assets/roc-fire-elemental.webp) | ![Storm Spirit](assets/roc-storm-spirit.webp) |
 
 | Forge Guardian | Captain Blackbrine | Weapons & Ranged Arsenal |
 | :---: | :---: | :---: |
