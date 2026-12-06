@@ -23,7 +23,7 @@ Self-taught full-stack, native desktop, and **Realm of Crafts game developer** i
 | --- | --- | --- |
 | [OpenBuild](https://github.com/Hydrada/OpenBuild) | TypeScript, Fastify, PostgreSQL | Open-source, self-hostable construction project management: drawings, RFIs, submittals, field logs, budgets and pay apps (v0.2.0 pre-release) |
 | [OpenDraft](https://github.com/Hydrada/OpenDraft) | Electron, TypeScript | Free, MIT-licensed PDF markup, measurement and takeoff for construction drawings (v0.1.1 test release) |
-| [Realm of Crafts](https://barebones-woodlands.brandondawson101.workers.dev/) | Blender Python, Three.js, glTF/Meshopt, Playwright | **Game developer**: original rigged 3D NPCs, elementals, creatures, bosses, weapons, combat animations, and Three.js client improvements (private upstream repo) |
+| [Realm of Crafts](https://barebones-woodlands.brandondawson101.workers.dev/) | Blender Python, Three.js, glTF/Meshopt, D3D12, Playwright | **Game developer**: 13 merged production updates — 100% 3D NPCs (157/157), 100% 3D mobs (73/73), 100% skill pets, 24 sculpted world packs (277 models), Coin Purse, HUD/QoL overhaul, GPU FPS tuning & experimental D3D12 native client (private upstream repo) |
 | [Hydra-Video-Harness](https://github.com/Hydrada/Hydra-Video-Harness) | Electron, Node, Android | AI video job queue with live progress + companion app |
 | [Mosaic-Files](https://github.com/Hydrada/Mosaic-Files) | .NET 8 / WinUI 3 | Windows file manager with fast search + WSL/Docker browsing |
 | [Project-Forge-Public](https://github.com/Hydrada/Project-Forge-Public) | .NET 8 / WPF | Offline single-player trainer shell (safety-focused sample) |
@@ -38,6 +38,10 @@ Self-taught full-stack, native desktop, and **Realm of Crafts game developer** i
 | Forge Guardian | Captain Blackbrine | Weapons & Ranged Arsenal |
 | :---: | :---: | :---: |
 | ![Forge Guardian](assets/roc-forge-guardian.webp) | ![Captain Blackbrine](assets/roc-captain-blackbrine.webp) | ![Weapons and Ranged Arsenal](assets/roc-weapons.webp) |
+
+| Mining Guild & Deepforge Pack | Southside Market (Live In-Game) | D3D12 Native Client (144 FPS) |
+| :---: | :---: | :---: |
+| ![Mining Guild and Deepforge Pack](assets/roc-mining-pack.webp) | ![Southside Market In-Game](assets/roc-market-ingame.webp) | ![D3D12 Native Client Prototype](assets/roc-native-d3d12.webp) |
 
 #### Contact
 - Email: `st6.reapz@gmail.com`
