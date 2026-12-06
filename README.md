@@ -1,6 +1,6 @@
 ### Hi, I'm Morgan Nichols
 
-Self-taught full-stack developer in **Framingham, MA** (Eastern time), building under the **Hydra Foundry** name. I ship real tools end-to-end — Python automation, Electron/Node AI apps, .NET/WinUI desktop and game mods — with day-to-day AI-assisted development (Cursor / Claude-style workflows).
+Self-taught full-stack & native desktop developer in **Framingham, MA** (Eastern time), building under the **Hydra Foundry** name. My day-to-day stack spans **C++23 / WinUI 3 / Win2D**, **Rust / Tauri**, **TypeScript / React / Next.js / Node**, **Python**, **.NET**, **Android / Jetpack Compose**, **SQLite / PostgreSQL**, **Cloudflare Workers & Pages**, and **Blender / Three.js / UE4SS** game pipelines — shipped end-to-end with AI-assisted development workflows.
 
 **Looking for:** early-career / junior full-stack, platform, or AI-adjacent software roles (prefer remote / WFH). US work authorization · no sponsorship needed.
 
@@ -14,7 +14,7 @@ Self-taught full-stack developer in **Framingham, MA** (Eastern time), building 
 | Product | Status | What it is |
 | --- | --- | --- |
 | [Hadalyx](https://hadalyx.com) | On sale | Local AI chat, image and video tools for Windows PCs with NVIDIA GPUs |
-| [UtiliFolio](https://utilifolio.com) | Pilot preview | Offline Windows app that turns water-service field measurements into finished tie cards (formerly UtiliVault) |
+| [UtiliFolio](https://utilifolio.com) | Active field preview | Native C++23 / WinUI 3 / Win2D offline Windows desktop app that turns water and sewer field measurements into finished 300 DPI tie cards (formerly UtiliVault) |
 | [HydrantLoop](https://hydrantloop.com) | Controlled testing | Mobile-first field toolkit for hydrant flushing, flow tests and municipal water operations |
 | [Bay State Exams](https://baystateexams.com) | Preparing for Google Play | Massachusetts hoisting and water/wastewater operator exam-prep apps |
 
